@@ -3,7 +3,7 @@
     "company": "Ghanaz Travel And Event (G.T.A.E)",
     "whatsapp": "60108800854",
     "email": "",
-    "asOf": "2026-11-29",
+    "asOf": "2026-11-30",
     "editPin": ""
   },
   "trips": [
@@ -2670,8 +2670,7 @@
               "arr": "2027-01-11T21:50"
             },
             "bag": "20KG"
-          },
-          "left": 2
+          }
         },
         {
           "date": "2027-01-10",
