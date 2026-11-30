@@ -364,7 +364,7 @@
       "deps": [
         {
           "date": "2027-01-03",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -658,7 +658,7 @@
         },
         {
           "date": "2027-06-03",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
