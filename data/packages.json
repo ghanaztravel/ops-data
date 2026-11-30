@@ -3,7 +3,7 @@
     "company": "Ghanaz Travel And Event (G.T.A.E)",
     "whatsapp": "60108800854",
     "email": "",
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "editPin": ""
   },
   "trips": [
@@ -2767,15 +2767,7 @@
       "meal": "Breakfast included",
       "cancel": "Free cancellation until the date the office confirms. After that, no refund.",
       "from": 196,
-      "checked": "2026-11-19",
-      "promo": {
-        "title": "",
-        "until": "2026-11-30",
-        "from": "2026-11-19",
-        "to": "2026-12-04",
-        "terms": "Breakfast for 2 included. 2 adults per room. Price per room per night.\nFree cancellation up to 8 days before check-in. After that, non-refundable.\n\"From\" price is for selected dates only. Weekends and holidays may be higher.\nSubject to room",
-        "price": 196
-      }
+      "checked": "2026-11-19"
     },
     {
       "id": "hh6vkyx",
@@ -2786,15 +2778,7 @@
       "meal": "Room only",
       "cancel": "Free cancellation until the date the office confirms. After that, no refund.",
       "from": 489,
-      "checked": "2026-11-19",
-      "promo": {
-        "title": "Winter Deal",
-        "until": "2026-11-30",
-        "from": "2026-11-19",
-        "to": "2026-12-04",
-        "terms": "Room only, 2 adults per room. Price per room per night.\nFree cancellation up to 7 days before check-in. After that, non-refundable.\n\"From\" price is for weekday stays. Weekends and public holidays may be higher.\nSubject to room availability ",
-        "price": 369
-      }
+      "checked": "2026-11-19"
     },
     {
       "id": "hq9n38q",
@@ -2805,15 +2789,7 @@
       "meal": "Room only",
       "cancel": "Free cancellation until the date the office confirms. After that, no refund.",
       "from": 369,
-      "checked": "2026-11-19",
-      "promo": {
-        "title": "",
-        "until": "2026-11-30",
-        "from": "2026-11-19",
-        "to": "2026-12-04",
-        "terms": "Room only, 2 adults per room. Price per room per night.\nFree cancellation up to 7 days before check-in. After that, non-refundable.\n\"From\" price is for weekday stays. Weekends and public holidays may be higher.\nSubject to room availability ",
-        "price": 359
-      }
+      "checked": "2026-11-19"
     },
     {
       "id": "hqdg3jw",
@@ -2835,15 +2811,7 @@
       "meal": "Room only",
       "cancel": "Free cancellation until the date the office confirms. After that, no refund.",
       "from": 420,
-      "checked": "2026-11-20",
-      "promo": {
-        "title": "",
-        "until": "2026-11-30",
-        "from": "2026-11-20",
-        "to": "2026-12-31",
-        "terms": "Room only, 2 adults per room. Price per room per night.\nFree cancellation up to 7 days before check-in. After that, non-refundable.\n\"From\" price is for weekday stays. Weekends and public holidays may be higher.\nSubject to room availability ",
-        "price": 409
-      }
+      "checked": "2026-11-20"
     },
     {
       "id": "h8tc5g9",
