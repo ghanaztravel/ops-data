@@ -178,7 +178,7 @@
       "priceSeniorNonMY": 0,
       "promoMY": 429,
       "promoNonMY": 0,
-      "promoUntil": "2026-11-20",
+      "promoUntil": "2026-12-31",
       "material": "https://drive.google.com/drive/folders/1YDJzgsXoz5ACOBZEDPtKoa8tkfeF3_Eo?usp=drive_link",
       "image": "https://i.postimg.cc/0N1Rb4xt/Chat-GPT-Image-Sep-23-2026-07-57-31-PM.png",
       "itin": [
@@ -289,7 +289,7 @@
       "priceSeniorNonMY": 0,
       "promoMY": 699,
       "promoNonMY": 699,
-      "promoUntil": "2026-11-12",
+      "promoUntil": "2026-12-31",
       "material": "https://drive.google.com/drive/folders/1sC_GjNAkgMlJ0DRL_p-lYNClAf1V_ykB?usp=drive_link",
       "image": "https://i.postimg.cc/nhb9s2PY/Chat-GPT-Image-Sep-24-2026-05-35-51-PM.png",
       "itin": [
@@ -955,7 +955,7 @@
       "deps": [
         {
           "date": "2027-01-13",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -1063,7 +1063,7 @@
       "deps": [
         {
           "date": "2027-01-06",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -1256,7 +1256,7 @@
       "deps": [
         {
           "date": "2026-12-28",
-          "st": "open",
+          "st": "low",
           "note": "",
           "flight": {
             "out": {
@@ -1290,7 +1290,7 @@
         },
         {
           "date": "2027-01-04",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -1494,7 +1494,7 @@
         },
         {
           "date": "2027-05-20",
-          "st": "open",
+          "st": "low",
           "note": "",
           "flight": {
             "out": {
@@ -2049,7 +2049,7 @@
       "deps": [
         {
           "date": "2026-12-01",
-          "st": "open",
+          "st": "low",
           "note": "",
           "flight": {
             "out": {
