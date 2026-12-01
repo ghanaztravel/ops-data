@@ -3,7 +3,7 @@
     "company": "Ghanaz Travel And Event (G.T.A.E)",
     "whatsapp": "60108800854",
     "email": "",
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "editPin": ""
   },
   "trips": [
@@ -2046,21 +2046,7 @@
         "Excess baggage charges",
         "Any other items not stated in the package"
       ],
-      "deps": [
-        {
-          "date": "2026-12-01",
-          "st": "low",
-          "note": "",
-          "flight": {
-            "out": {
-              "al": "Malaysia Airlines"
-            },
-            "ret": {
-              "al": "Malaysia Airlines"
-            }
-          }
-        }
-      ],
+      "deps": [],
       "tourCode": "CDJZHL6D4N"
     },
     {

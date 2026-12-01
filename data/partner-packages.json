@@ -1644,22 +1644,7 @@
       "commissionNonMY": 100,
       "deposit": "1000",
       "active": true,
-      "deps": [
-        {
-          "date": "2026-12-01",
-          "st": "low",
-          "note": "",
-          "flight": {
-            "out": {
-              "al": "Malaysia Airlines"
-            },
-            "ret": {
-              "al": "Malaysia Airlines"
-            }
-          },
-          "left": 1
-        }
-      ],
+      "deps": [],
       "tourCode": "CDJZHL6D4N"
     },
     {
