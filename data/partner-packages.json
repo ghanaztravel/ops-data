@@ -1981,8 +1981,8 @@
       "priceChildNonMY": 5999,
       "priceSeniorMY": 5999,
       "priceSeniorNonMY": 5999,
-      "promoMY": 6000,
-      "promoNonMY": 6000,
+      "promoMY": 6099,
+      "promoNonMY": 6099,
       "promoUntil": "2026-12-31",
       "material": "https://drive.google.com/drive/folders/1EnG3sWBnOKOwimA4-RxMux9mOV4cgNF4?usp=drive_link",
       "image": "https://i.postimg.cc/9Qpv3Mr8/Catching-snow-on-a-glowing-Japanese-street.png",
@@ -2060,6 +2060,77 @@
         }
       ],
       "tourCode": "SPPR6D5N"
+    },
+    {
+      "id": "tnk2aim",
+      "name": "JAPAN OSAKA – 6D4N",
+      "dir": "outbound",
+      "country": "Japan",
+      "dest": "Osaka • Kyoto • Nara",
+      "days": "6D4N",
+      "ptype": "full",
+      "priceMY": 5499,
+      "priceNonMY": 5499,
+      "priceChildMY": 4999,
+      "priceChildNonMY": 4999,
+      "priceSeniorMY": 5099,
+      "priceSeniorNonMY": 5099,
+      "promoMY": 5099,
+      "promoNonMY": 5099,
+      "promoUntil": "2027-02-28",
+      "material": "https://drive.google.com/drive/folders/1YsDQImm7XkJ_sx_Or2lSOxsGDivoJip5?usp=drive_link",
+      "image": "https://i.postimg.cc/fbjsqw85/OSAKA-KYOTO-NARA.png",
+      "commissionMY": 100,
+      "commissionNonMY": 100,
+      "deposit": "2000",
+      "active": true,
+      "deps": [
+        {
+          "date": "2027-03-23",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Batik Airlines",
+              "no": "OD860",
+              "route": "KUL-KIX",
+              "dep": "2027-03-23T23:00",
+              "arr": "2027-03-24T06:25"
+            },
+            "ret": {
+              "al": "Batik Airlines",
+              "no": "OD861",
+              "route": "KIX-KUL",
+              "dep": "2027-03-28T09:00",
+              "arr": "2027-03-28T15:10"
+            },
+            "bag": "20KG"
+          }
+        },
+        {
+          "date": "2027-05-30",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Batik Airlines",
+              "no": "OD860",
+              "route": "KUL-KIX",
+              "dep": "2027-05-30T23:00",
+              "arr": "2027-05-31T06:25"
+            },
+            "ret": {
+              "al": "Batik Airlines",
+              "no": "OD861",
+              "route": "KIX-KUL",
+              "dep": "2027-06-04T09:00",
+              "arr": "2027-06-04T15:10"
+            },
+            "bag": "20KG"
+          }
+        }
+      ],
+      "tourCode": "JPNOS6D4N"
     }
   ],
   "featuredPush": [

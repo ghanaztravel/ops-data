@@ -2604,8 +2604,8 @@
       "priceChildNonMY": 5999,
       "priceSeniorMY": 5999,
       "priceSeniorNonMY": 5999,
-      "promoMY": 6000,
-      "promoNonMY": 6000,
+      "promoMY": 6099,
+      "promoNonMY": 6099,
       "promoUntil": "2026-12-31",
       "material": "https://drive.google.com/drive/folders/1EnG3sWBnOKOwimA4-RxMux9mOV4cgNF4?usp=drive_link",
       "image": "https://i.postimg.cc/9Qpv3Mr8/Catching-snow-on-a-glowing-Japanese-street.png",
@@ -2704,6 +2704,99 @@
         }
       ],
       "tourCode": "SPPR6D5N"
+    },
+    {
+      "id": "tnk2aim",
+      "name": "JAPAN OSAKA – 6D4N",
+      "dir": "outbound",
+      "country": "Japan",
+      "dest": "Osaka • Kyoto • Nara",
+      "days": "6D4N",
+      "ptype": "full",
+      "priceMY": 5499,
+      "priceNonMY": 5499,
+      "priceChildMY": 4999,
+      "priceChildNonMY": 4999,
+      "priceSeniorMY": 5099,
+      "priceSeniorNonMY": 5099,
+      "promoMY": 5099,
+      "promoNonMY": 5099,
+      "promoUntil": "2027-02-28",
+      "material": "https://drive.google.com/drive/folders/1YsDQImm7XkJ_sx_Or2lSOxsGDivoJip5?usp=drive_link",
+      "image": "https://i.postimg.cc/fbjsqw85/OSAKA-KYOTO-NARA.png",
+      "itin": [
+        "Day 1 Kuala Lumpur → Osaka (MOB): (Overnight flight) Gather at KLIA / KLIA2 for flight check-in and a short briefing. Board your overnight flight to Osaka, Japan.",
+        "Day 2 Osaka → Nara → Osaka (No meals): Osaka – Hotel Hillarys / Prince Smart Inn / Porta Inn Bentencho or equivalent (Arrival and Nara sightseeing) Arrive at Kansai International Airport and meet the local representative. Visit Nara Park; explore Shinsekai; photo stop at Tsutenkaku Tower. Transfer to the hotel for check-in. Meals on own.",
+        "Day 3 Osaka (No meals): Osaka – Hotel Hillarys / Prince Smart Inn / Porta Inn Bentencho or equivalent (Osaka city sightseeing) Visit Osaka Castle; Kuromon Market; lunch stop at a halal restaurant (own expense); photo stop at the iconic Glico sign; explore Namba, Dotonbori and Shinsaibashi. Return to the hotel. Meals on own.",
+        "Day 4 Osaka (No meals): Osaka – Hotel Hillarys / Prince Smart Inn / Porta Inn Bentencho or equivalent (Free and easy; one-day subway pass included) Explore Osaka independently using your one-day subway pass. Suggested attractions include Tempozan Ferris Wheel, Captain Line Cruise, the Universal Studios Japan globe and Hard Rock merchandise shopping (additional charges where applicable). Optional full-day Universal Studios Japan or Biwako Valley excursion at additional cost. Meals on own.",
+        "Day 5 Osaka → Kyoto → Osaka (No meals): Osaka – Hotel Hillarys / Prince Smart Inn / Porta Inn Bentencho or equivalent (Kyoto cultural sightseeing) Visit Arashiyama Bamboo Forest; Kimono Forest; enjoy views of the Katsura River from Togetsukyo Bridge. Lunch stop at a halal restaurant (own expense); visit Kiyomizu-dera; explore Sannenzaka and Ninenzaka historical streets; photo stop at Yasaka Pagoda. Return to Osaka. Meals on own.",
+        "Day 6 Osaka → Kuala Lumpur (MOB): (Departure transfer according to flight schedule; tour ends) Check out and transfer to Kansai International Airport for your return flight to Kuala Lumpur."
+      ],
+      "inc": [
+        "Return flight tickets Kuala Lumpur–Osaka–Kuala Lumpur",
+        "In-flight meals",
+        "20kg checked baggage allowance",
+        "4 nights’ hotel/apartment accommodation",
+        "Private airport transfers",
+        "Private transportation for scheduled sightseeing, stated as 10–12 hours daily",
+        "Osaka, Nara and Kyoto city tours",
+        "Entrance fees as stated in the itinerary",
+        "One-day subway pass"
+      ],
+      "exc": [
+        "Meals and beverages, except included in-flight meals",
+        "Porter service",
+        "Travel insurance",
+        "Optional activities",
+        "Single room supplement: RM1,500 per person"
+      ],
+      "deps": [
+        {
+          "date": "2027-03-23",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Batik Airlines",
+              "no": "OD860",
+              "route": "KUL-KIX",
+              "dep": "2027-03-23T23:00",
+              "arr": "2027-03-24T06:25"
+            },
+            "ret": {
+              "al": "Batik Airlines",
+              "no": "OD861",
+              "route": "KIX-KUL",
+              "dep": "2027-03-28T09:00",
+              "arr": "2027-03-28T15:10"
+            },
+            "bag": "20KG"
+          }
+        },
+        {
+          "date": "2027-05-30",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Batik Airlines",
+              "no": "OD860",
+              "route": "KUL-KIX",
+              "dep": "2027-05-30T23:00",
+              "arr": "2027-05-31T06:25"
+            },
+            "ret": {
+              "al": "Batik Airlines",
+              "no": "OD861",
+              "route": "KIX-KUL",
+              "dep": "2027-06-04T09:00",
+              "arr": "2027-06-04T15:10"
+            },
+            "bag": "20KG"
+          }
+        }
+      ],
+      "tourCode": "JPNOS6D4N"
     }
   ],
   "featuredPush": [
