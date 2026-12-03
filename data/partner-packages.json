@@ -975,7 +975,7 @@
               "route": "SGN-KUL"
             }
           },
-          "left": 3
+          "left": 1
         },
         {
           "date": "2026-12-29",
@@ -1880,8 +1880,9 @@
       "deps": [
         {
           "date": "2026-12-22",
-          "st": "open",
-          "note": ""
+          "st": "full",
+          "note": "",
+          "left": 10
         }
       ],
       "tourCode": "GLN6D5N"
