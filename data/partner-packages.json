@@ -270,7 +270,7 @@
         },
         {
           "date": "2027-01-20",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -283,7 +283,8 @@
               "no": "MH 389",
               "route": "PVG-KUL"
             }
-          }
+          },
+          "left": 15
         },
         {
           "date": "2027-03-25",
@@ -382,7 +383,7 @@
         },
         {
           "date": "2027-01-05",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -395,11 +396,12 @@
               "no": "MH 389",
               "route": "PVG-KUL"
             }
-          }
+          },
+          "left": 4
         },
         {
           "date": "2027-01-19",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -412,7 +414,8 @@
               "no": "MH 389",
               "route": "PVG-KUL"
             }
-          }
+          },
+          "left": 15
         },
         {
           "date": "2027-01-27",
@@ -961,7 +964,7 @@
       "deps": [
         {
           "date": "2026-12-28",
-          "st": "low",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -1031,7 +1034,7 @@
         },
         {
           "date": "2027-01-13",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -1044,7 +1047,8 @@
               "no": "MH 759",
               "route": "SGN-KUL"
             }
-          }
+          },
+          "left": 15
         },
         {
           "date": "2027-01-15",
@@ -1065,7 +1069,7 @@
         },
         {
           "date": "2027-01-20",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -1078,7 +1082,8 @@
               "no": "MH 759",
               "route": "SGN-KUL"
             }
-          }
+          },
+          "left": 15
         },
         {
           "date": "2027-01-27",
@@ -1201,7 +1206,7 @@
         },
         {
           "date": "2027-05-20",
-          "st": "low",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -1219,7 +1224,7 @@
         },
         {
           "date": "2027-05-27",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -1232,7 +1237,8 @@
               "no": "MH 759",
               "route": "SGN-KUL"
             }
-          }
+          },
+          "left": 10
         },
         {
           "date": "2027-06-03",
@@ -1699,7 +1705,7 @@
       "deps": [
         {
           "date": "2027-01-03",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -1708,7 +1714,8 @@
             "ret": {
               "al": "Malaysia Airlines"
             }
-          }
+          },
+          "left": 20
         }
       ],
       "tourCode": "BJNGHSV6D5N"
