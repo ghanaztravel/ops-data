@@ -2158,7 +2158,27 @@
       "commissionNonMY": 3880,
       "deposit": "",
       "active": true,
-      "deps": [],
+      "deps": [
+        {
+          "date": "2027-01-04",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Malaysia Airlines",
+              "no": "MH66",
+              "route": "KUL - ICN",
+              "dep": "2027-01-04T06:30"
+            },
+            "ret": {
+              "al": "Malaysia Airlines",
+              "no": "MH67",
+              "route": "KUL - ICN",
+              "dep": "2027-01-04T16:35"
+            }
+          }
+        }
+      ],
       "tourCode": "SELKRMF6D4N"
     }
   ],
