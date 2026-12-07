@@ -2134,6 +2134,32 @@
         }
       ],
       "tourCode": "JPNOS6D4N"
+    },
+    {
+      "id": "tajyv7t",
+      "name": "SEOUL KOREA MUSLIM FRIENDLY 6D4N",
+      "dir": "outbound",
+      "country": "Korea",
+      "dest": "",
+      "days": "6D5N",
+      "ptype": "full",
+      "priceMY": 3880,
+      "priceNonMY": 3880,
+      "priceChildMY": 0,
+      "priceChildNonMY": 0,
+      "priceSeniorMY": 0,
+      "priceSeniorNonMY": 0,
+      "promoMY": 0,
+      "promoNonMY": 0,
+      "promoUntil": "",
+      "material": "",
+      "image": "",
+      "commissionMY": 3880,
+      "commissionNonMY": 3880,
+      "deposit": "",
+      "active": true,
+      "deps": [],
+      "tourCode": "SELKRMF6D4N"
     }
   ],
   "featuredPush": [

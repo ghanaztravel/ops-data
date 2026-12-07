@@ -2792,6 +2792,61 @@
         }
       ],
       "tourCode": "JPNOS6D4N"
+    },
+    {
+      "id": "tajyv7t",
+      "name": "SEOUL KOREA MUSLIM FRIENDLY 6D4N",
+      "dir": "outbound",
+      "country": "Korea",
+      "dest": "",
+      "days": "6D5N",
+      "ptype": "full",
+      "priceMY": 3880,
+      "priceNonMY": 3880,
+      "priceChildMY": 0,
+      "priceChildNonMY": 0,
+      "priceSeniorMY": 0,
+      "priceSeniorNonMY": 0,
+      "promoMY": 0,
+      "promoNonMY": 0,
+      "promoUntil": "",
+      "material": "",
+      "image": "",
+      "itin": [
+        "- Day 1 Kuala Lumpur → Incheon (MOB): Incheon Hotel (Arrival Day) Gather at KLIA for check-in and board the flight from Kuala Lumpur to Seoul (Incheon).",
+        "- Day 2 Incheon → Nami Island → Garden of Morning Calm (L/D): Incheon Hotel (Nami Island & Seasonal Experience) Upon arrival at Incheon International Airport, travel to Chuncheon and take a ferry to Nami Island, famous as a filming location for Winter Sonata. Visit Garden of the Morning Calm (March–November). During winter (December–February), enjoy a snow experience at the Ski Resort, subject to weather conditions and operational changes. Dinner and overnight in Incheon.",
+        "- Day 3 Incheon → Seoul City Tour (B/L/D): Seoul Hotel (Palace & Seoul Highlights) Breakfast at hotel and check out. Visit Gyeongbokgung Palace, a historic royal palace from the Joseon Dynasty. Explore N Seoul Tower by EV bus (Observatory entrance not included) and visit Starfield Library at COEX Mall, featuring impressive 13-metre-high bookshelves. Dinner and check in at the hotel in Seoul. Optional: Hanbok rental at Gyeongbokgung Palace (approximately KRW 20,000 per person).",
+        "- Day 4 Seoul City Tour → Shopping (B/L/D): Seoul Hotel (Shopping & Cultural Experience) Breakfast at hotel. Visit Cosmetic Outlet and Red Pine Gallery. Proceed to Itaewon Mosque for prayer and explore Itaewon Shopping Street. Enjoy free time for shopping at Myeongdong Shopping Street and Namdaemun Shopping Street. Overnight in Seoul.",
+        "- Day 5 Seoul Free & Easy (B): Seoul Hotel (Free & Easy Day) Breakfast at hotel. Enjoy free time to explore Seoul at your own leisure. Overnight in Seoul. Optional Tour: USD 130 per person (minimum 15 persons), including lunch, dinner, tour guide, tipping and Everland Theme Park entrance ticket. Visit Everland Theme Park and Hongdae Shopping Street.",
+        "- Day 6 Seoul → Incheon → Kuala Lumpur (MOB): (Departure Day) Transfer to Incheon International Airport and board the flight from Incheon to Kuala Lumpur. Arrive in Kuala Lumpur. Tour ends."
+      ],
+      "inc": [
+        "Round-trip economy class flight tickets",
+        "Fuel surcharge and airport taxes",
+        "30kg checked baggage allowance for both departure and return flights",
+        "In-flight meals for both departure and return flights",
+        "4 nights’ accommodation at a 3-star hotel",
+        "Daily breakfast at the hotel",
+        "Halal / Muslim-friendly meals as per itinerary",
+        "Air-conditioned coach transportation with driver",
+        "Professional English-speaking tour guide",
+        "Entrance fees to attractions as per itinerary",
+        "Experienced tour leader",
+        "K-ETA application (for eligible nationalities & first-time applications only)",
+        "Group insurance",
+        "Tips for tour guide & coach driver"
+      ],
+      "exc": [
+        "Additional insurance coverage",
+        "Insurance coverage for participants aged 65 years and above",
+        "Additional surcharges during peak seasons, festive periods and public holidays",
+        "Additional hotel services such as laundry, snacks, minibar and porter services unless otherwise stated in the itinerary",
+        "Excess baggage charges",
+        "Any other items not stated in the package",
+        "Second and subsequent K-ETA applications (limited to 3 applications only)"
+      ],
+      "deps": [],
+      "tourCode": "SELKRMF6D4N"
     }
   ],
   "featuredPush": [
