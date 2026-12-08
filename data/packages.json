@@ -3,7 +3,7 @@
     "company": "Ghanaz Travel And Event (G.T.A.E)",
     "whatsapp": "60108800854",
     "email": "",
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "editPin": ""
   },
   "trips": [
@@ -2576,13 +2576,7 @@
         "Optional activities and personal expenses",
         "Lijiang Romance Show: RMB260 per person"
       ],
-      "deps": [
-        {
-          "date": "2026-12-08",
-          "st": "full",
-          "note": "School holiday"
-        }
-      ],
+      "deps": [],
       "tourCode": "YNNNSS9D7N"
     },
     {

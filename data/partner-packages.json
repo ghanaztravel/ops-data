@@ -1960,14 +1960,7 @@
       "commissionNonMY": 300,
       "deposit": "4890",
       "active": true,
-      "deps": [
-        {
-          "date": "2026-12-08",
-          "st": "full",
-          "note": "School holiday",
-          "left": 16
-        }
-      ],
+      "deps": [],
       "tourCode": "YNNNSS9D7N"
     },
     {
