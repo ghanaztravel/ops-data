@@ -246,8 +246,8 @@
       "active": true,
       "deps": [
         {
-          "date": "2027-01-03",
-          "st": "full",
+          "date": "2027-01-13",
+          "st": "open",
           "note": "",
           "flight": {
             "out": {
@@ -260,8 +260,7 @@
               "no": "MH 389",
               "route": "PVG-KUL"
             }
-          },
-          "left": 21
+          }
         },
         {
           "date": "2027-01-20",
