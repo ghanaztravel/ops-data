@@ -500,7 +500,7 @@
         },
         {
           "date": "2027-01-04",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -2842,7 +2842,7 @@
       "deps": [
         {
           "date": "2027-01-04",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -2989,7 +2989,7 @@
         },
         {
           "date": "2027-04-23",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
@@ -3010,7 +3010,7 @@
         },
         {
           "date": "2027-04-24",
-          "st": "open",
+          "st": "full",
           "note": "",
           "flight": {
             "out": {
