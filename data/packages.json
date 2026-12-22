@@ -3,7 +3,7 @@
     "company": "Ghanaz Travel And Event (G.T.A.E)",
     "whatsapp": "60108800854",
     "email": "",
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "editPin": ""
   },
   "trips": [
@@ -2452,13 +2452,7 @@
         "Travel insurance",
         "Tourism tax and visa fees, if applicable"
       ],
-      "deps": [
-        {
-          "date": "2026-12-22",
-          "st": "full",
-          "note": ""
-        }
-      ],
+      "deps": [],
       "tourCode": "GLN6D5N"
     },
     {

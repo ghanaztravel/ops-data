@@ -1879,14 +1879,7 @@
       "commissionNonMY": 200,
       "deposit": "3499",
       "active": true,
-      "deps": [
-        {
-          "date": "2026-12-22",
-          "st": "full",
-          "note": "",
-          "left": 10
-        }
-      ],
+      "deps": [],
       "tourCode": "GLN6D5N"
     },
     {
