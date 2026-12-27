@@ -1331,8 +1331,8 @@
       "dest": "Bangkok • Kanchanaburi",
       "days": "4D3N",
       "ptype": "full",
-      "priceMY": 4280,
-      "priceNonMY": 4280,
+      "priceMY": 2280,
+      "priceNonMY": 2280,
       "priceChildMY": 0,
       "priceChildNonMY": 0,
       "priceSeniorMY": 0,
@@ -1451,6 +1451,202 @@
         }
       ],
       "tourCode": "BGKKNCB4D3N"
+    },
+    {
+      "id": "t54yabq",
+      "name": "BANGKOK KANCHANABURI-5D4N",
+      "dir": "outbound",
+      "country": "Thailand",
+      "dest": "Bangkok • Kanchanaburi",
+      "days": "5D4N",
+      "ptype": "full",
+      "priceMY": 3180,
+      "priceNonMY": 3180,
+      "priceChildMY": 0,
+      "priceChildNonMY": 0,
+      "priceSeniorMY": 0,
+      "priceSeniorNonMY": 0,
+      "promoMY": 0,
+      "promoNonMY": 0,
+      "promoUntil": "",
+      "material": "https://drive.google.com/drive/folders/1DlXCo6nTfIBsoWUL26tCYKVUGXNjjgWT?usp=drive_link",
+      "image": "https://i.postimg.cc/GmKGwM6c/Bangkok-and-Kanchanaburi-scenic-travel-collage.png",
+      "commissionMY": 100,
+      "commissionNonMY": 100,
+      "deposit": "1000",
+      "active": true,
+      "deps": [],
+      "tourCode": "BGKKNCB5D4N"
+    },
+    {
+      "id": "thl6pvu",
+      "name": "BEIJING & INNER MONGOLIA-6D4N",
+      "dir": "outbound",
+      "country": "China",
+      "dest": "Beijing • Inner Mongolia",
+      "days": "6D4N",
+      "ptype": "full",
+      "priceMY": 3680,
+      "priceNonMY": 3680,
+      "priceChildMY": 0,
+      "priceChildNonMY": 0,
+      "priceSeniorMY": 0,
+      "priceSeniorNonMY": 0,
+      "promoMY": 0,
+      "promoNonMY": 0,
+      "promoUntil": "",
+      "material": "https://drive.google.com/drive/folders/1jmRE3s5Z-RbOrnt9bMeKHFHpVpHz2LVb?usp=drive_link",
+      "image": "https://i.postimg.cc/Z5ywxzM2/Great-Wall-and-Mongolian-Grasslands.png",
+      "commissionMY": 100,
+      "commissionNonMY": 100,
+      "deposit": "1000",
+      "active": true,
+      "deps": [
+        {
+          "date": "2027-04-27",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Malaysia Airlines"
+            },
+            "ret": {
+              "al": "Malaysia Airlines"
+            }
+          }
+        },
+        {
+          "date": "2027-04-28",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Malaysia Airlines"
+            },
+            "ret": {
+              "al": "Malaysia Airlines"
+            }
+          }
+        },
+        {
+          "date": "2027-05-04",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Malaysia Airlines"
+            },
+            "ret": {
+              "al": "Malaysia Airlines"
+            }
+          }
+        },
+        {
+          "date": "2027-05-13",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Malaysia Airlines"
+            },
+            "ret": {
+              "al": "Malaysia Airlines"
+            }
+          }
+        },
+        {
+          "date": "2027-06-08",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Malaysia Airlines"
+            },
+            "ret": {
+              "al": "Malaysia Airlines"
+            }
+          }
+        },
+        {
+          "date": "2027-07-06",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Malaysia Airlines"
+            },
+            "ret": {
+              "al": "Malaysia Airlines"
+            }
+          }
+        },
+        {
+          "date": "2027-07-27",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Malaysia Airlines"
+            },
+            "ret": {
+              "al": "Malaysia Airlines"
+            }
+          }
+        },
+        {
+          "date": "2027-08-05",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Malaysia Airlines"
+            },
+            "ret": {
+              "al": "Malaysia Airlines"
+            }
+          }
+        },
+        {
+          "date": "2027-08-07",
+          "st": "open",
+          "note": "",
+          "flight": {
+            "out": {
+              "al": "Malaysia Airlines"
+            },
+            "ret": {
+              "al": "Malaysia Airlines"
+            }
+          }
+        }
+      ],
+      "tourCode": "BJNGMGL6D4N"
+    },
+    {
+      "id": "t6wpa8l",
+      "name": "CHENGDU, JIUZHAI & HUALONG-6D4N",
+      "dir": "outbound",
+      "country": "China",
+      "dest": "Chengdu • Jiuzhai • Hualong",
+      "days": "6D4N",
+      "ptype": "full",
+      "priceMY": 4280,
+      "priceNonMY": 4280,
+      "priceChildMY": 0,
+      "priceChildNonMY": 0,
+      "priceSeniorMY": 0,
+      "priceSeniorNonMY": 0,
+      "promoMY": 0,
+      "promoNonMY": 0,
+      "promoUntil": "",
+      "material": "https://drive.google.com/drive/folders/1ByyetuV59pNLmjo9eYweejPuqYUO0tX8?usp=drive_link",
+      "image": "https://i.postimg.cc/9Q4KxF1F/Golden-sunrise-over-Sichuan-peaks.png",
+      "commissionMY": 100,
+      "commissionNonMY": 100,
+      "deposit": "1000",
+      "active": true,
+      "deps": [],
+      "tourCode": "CDJZHL6D4N"
     },
     {
       "id": "tw6gtkw",
@@ -2381,35 +2577,35 @@
       "tripId": "t1",
       "tripName": "YUNNAN-9D7N(MUSLIM FRIENDLY)",
       "depDate": "2027-05-22",
-      "caption": "✈️ YUNNAN-9D7N(MUSLIM FRIENDLY)\n9D7N • Kunming • Chuxiong • Dali • Lijiang\n💰 Was RM 5,290, now RM 4,890!\nPromo ends 31 Jan 2027 — don't miss out!\n📅 Departure: 22 May 2027\n📍 Book now: https://packages.ghanaz.com.my",
+      "caption": "✈️ YUNNAN-9D7N(MUSLIM FRIENDLY)\n9D7N • Kunming • Chuxiong • Dali • Lijiang\n💰 Was RM 5,290, now RM 4,890!\nPromo ends 31 Jan 2027 — don’t miss out!\n📅 Departure: 22 May 2027\n📍 Book now: https://packages.ghanaz.com.my",
       "savedAt": "2026-10-12T14:11:57.335Z"
     },
     {
       "tripId": "tyu6198",
       "tripName": "GUILIN–6D5N",
       "depDate": "2026-12-22",
-      "caption": "✈️ GUILIN–6D5N\n6D5N • LONGSHENG • YANGSHUO\n💰 Price: Was RM 3,599, now RM 3,499!\nPromo ends 1 Dec 2026 — don't miss out!\n📅 Departure: 22 Dec 2026\n📍 Book now: https://packages.ghanaz.com.my",
+      "caption": "✈️ GUILIN–6D5N\n6D5N • LONGSHENG • YANGSHUO\n💰 Price: Was RM 3,599, now RM 3,499!\nPromo ends 1 Dec 2026 — don’t miss out!\n📅 Departure: 22 Dec 2026\n📍 Book now: https://packages.ghanaz.com.my",
       "savedAt": "2026-10-30T03:27:19.153Z"
     },
     {
       "tripId": "t67ivpy",
       "tripName": "REDANG 3D2N (4-STAR RESORT)",
       "depDate": "",
-      "caption": "✈️ REDANG 3D2N (4-STAR RESORT)\n3D2N • Redang Island • Terengganu\n💰 Price: Was RM 769, now RM 660!\nPromo ends 31 Jan 2027 — don't miss out!\n📍 Book now: https://packages.ghanaz.com.my",
+      "caption": "✈️ REDANG 3D2N (4-STAR RESORT)\n3D2N • Redang Island • Terengganu\n💰 Price: Was RM 769, now RM 660!\nPromo ends 31 Jan 2027 — don’t miss out!\n📍 Book now: https://packages.ghanaz.com.my",
       "savedAt": "2026-11-04T15:00:23.742Z"
     },
     {
       "tripId": "tn6kgct",
       "tripName": "YUNNAN & SHANGRI-LA(SNOW SEASON) – 9D7N",
       "depDate": "2026-12-08",
-      "caption": "✈️ YUNNAN & SHANGRI-LA(SNOW SEASON) – 9D7N\n9D7N • Kunming • Dali • Lijiang • Shangri La\n💰 Price: Was RM 5,299, now RM 4,890!\nPromo ends 12 Dec 2026 — don't miss out!\n📅 Departure: 8 Dec 2026\n📍 Book now: https://packages.ghanaz.com.my",
+      "caption": "✈️ YUNNAN & SHANGRI-LA(SNOW SEASON) – 9D7N\n9D7N • Kunming • Dali • Lijiang • Shangri La\n💰 Price: Was RM 5,299, now RM 4,890!\nPromo ends 12 Dec 2026 — don’t miss out!\n📅 Departure: 8 Dec 2026\n📍 Book now: https://packages.ghanaz.com.my",
       "savedAt": "2026-11-11T17:08:02.685Z"
     },
     {
       "tripId": "trsemte",
       "tripName": "SHANGHAI DISNEYLAND-5D4N",
       "depDate": "2027-01-27",
-      "caption": "✈️ SHANGHAI DISNEYLAND-5D4N\n5D4N • Shanghai • Disneyland\n💰 Price: Was RM 4,180, now RM 3,800!\nPromo ends 31 Dec 2026 — don't miss out!\n📅 Departure: 27 Jan 2027\n📍 Book now: https://packages.ghanaz.com.my",
+      "caption": "✈️ SHANGHAI DISNEYLAND-5D4N\n5D4N • Shanghai • Disneyland\n💰 Price: Was RM 4,180, now RM 3,800!\nPromo ends 31 Dec 2026 — don’t miss out!\n📅 Departure: 27 Jan 2027\n📍 Book now: https://packages.ghanaz.com.my",
       "savedAt": "2026-11-25T08:25:39.103Z"
     }
   ],
@@ -2556,7 +2752,7 @@
       "meal": "Room only",
       "cancel": "Free cancellation until the date the office confirms. After that, no refund.",
       "from": 215,
-      "checked": "2026-11-20",
+      "checked": "2026-11-19",
       "comm": 10
     },
     {
