@@ -958,24 +958,6 @@
       "active": true,
       "deps": [
         {
-          "date": "2026-12-28",
-          "st": "full",
-          "note": "",
-          "flight": {
-            "out": {
-              "al": "Malaysia Airlines",
-              "no": "MH 750",
-              "route": "KUL-SGN"
-            },
-            "ret": {
-              "al": "Malaysia Airlines",
-              "no": "MH 759",
-              "route": "SGN-KUL"
-            }
-          },
-          "left": 1
-        },
-        {
           "date": "2026-12-29",
           "st": "open",
           "note": "",
