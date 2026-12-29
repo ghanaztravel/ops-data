@@ -3,7 +3,7 @@
     "company": "Ghanaz Travel And Event (G.T.A.E)",
     "whatsapp": "60108800854",
     "email": "",
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "editPin": ""
   },
   "trips": [
@@ -1249,23 +1249,6 @@
         "Any other items not stated in the package"
       ],
       "deps": [
-        {
-          "date": "2026-12-29",
-          "st": "open",
-          "note": "",
-          "flight": {
-            "out": {
-              "al": "Malaysia Airlines",
-              "no": "MH 750",
-              "route": "KUL-SGN"
-            },
-            "ret": {
-              "al": "Malaysia Airlines",
-              "no": "MH 759",
-              "route": "SGN-KUL"
-            }
-          }
-        },
         {
           "date": "2027-01-04",
           "st": "full",
