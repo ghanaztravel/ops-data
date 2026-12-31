@@ -127,12 +127,6 @@
       "active": true,
       "deps": [
         {
-          "date": "2026-12-31",
-          "st": "full",
-          "note": "",
-          "left": 37
-        },
-        {
           "date": "2027-01-21",
           "st": "open",
           "note": "Thaipusam"
