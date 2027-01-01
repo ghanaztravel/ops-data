@@ -2568,31 +2568,7 @@
       "savedAt": "2026-11-25T08:25:39.103Z"
     }
   ],
-  "incentive": {
-    "tiers": [
-      {
-        "pax": 10,
-        "reward": "RM100 Cash Voucher",
-        "icon": "🎁"
-      },
-      {
-        "pax": 15,
-        "reward": "RM150 Cash Voucher",
-        "icon": "🎟️"
-      },
-      {
-        "pax": 20,
-        "reward": "2D1N Singapore",
-        "icon": "🏨"
-      },
-      {
-        "pax": 30,
-        "reward": "Flight Ticket Voucher",
-        "icon": "✈️"
-      }
-    ],
-    "until": "2027-01-01"
-  },
+  "incentive": null,
   "hotels": [
     {
       "id": "hhs801b",
