@@ -1763,7 +1763,8 @@
       "commissionNonMY": 25,
       "deposit": "200",
       "active": true,
-      "deps": []
+      "deps": [],
+      "tourCode": "LNGKP3D2N"
     },
     {
       "id": "tll0sxp",
