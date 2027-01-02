@@ -336,23 +336,6 @@
       "active": true,
       "deps": [
         {
-          "date": "2027-01-02",
-          "st": "open",
-          "note": "",
-          "flight": {
-            "out": {
-              "al": "Malaysia Airlines",
-              "no": "MH 388",
-              "route": "KUL-PVG"
-            },
-            "ret": {
-              "al": "Malaysia Airlines",
-              "no": "MH 389",
-              "route": "PVG-KUL"
-            }
-          }
-        },
-        {
           "date": "2027-01-04",
           "st": "full",
           "note": "",

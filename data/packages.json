@@ -3,7 +3,7 @@
     "company": "Ghanaz Travel And Event (G.T.A.E)",
     "whatsapp": "60108800854",
     "email": "",
-    "asOf": "2027-01-02",
+    "asOf": "2027-01-03",
     "editPin": ""
   },
   "trips": [
@@ -476,23 +476,6 @@
         "Any other items not stated under package inclusions."
       ],
       "deps": [
-        {
-          "date": "2027-01-02",
-          "st": "open",
-          "note": "",
-          "flight": {
-            "out": {
-              "al": "Malaysia Airlines",
-              "no": "MH 388",
-              "route": "KUL-PVG"
-            },
-            "ret": {
-              "al": "Malaysia Airlines",
-              "no": "MH 389",
-              "route": "PVG-KUL"
-            }
-          }
-        },
         {
           "date": "2027-01-04",
           "st": "full",
